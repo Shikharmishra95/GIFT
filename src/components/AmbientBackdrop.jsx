@@ -2,12 +2,12 @@ import { useEffect, useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import { giftConfig } from '../data/giftConfig'
 
-const FLOATING_PETALS = [
-  { id: 1, x: '12%', delay: 0, duration: 14, size: 12, drift: 26 },
-  { id: 2, x: '28%', delay: 2.4, duration: 16, size: 10, drift: -20 },
-  { id: 3, x: '48%', delay: 4.8, duration: 15, size: 14, drift: 22 },
-  { id: 4, x: '68%', delay: 1.2, duration: 17, size: 11, drift: -24 },
-  { id: 5, x: '86%', delay: 3.6, duration: 13, size: 13, drift: 18 },
+const FLOATING_SPARKLES = [
+  { id: 1, x: '10%', symbol: '✦', delay: 0, duration: 13, size: 13, drift: 24 },
+  { id: 2, x: '26%', symbol: '♡', delay: 2.2, duration: 15, size: 12, drift: -20 },
+  { id: 3, x: '45%', symbol: '✧', delay: 4.5, duration: 14, size: 14, drift: 18 },
+  { id: 4, x: '66%', symbol: '✦', delay: 1.1, duration: 16, size: 11, drift: -22 },
+  { id: 5, x: '84%', symbol: '♡', delay: 3.3, duration: 13, size: 13, drift: 16 },
 ]
 
 const DRIFT_DIRECTIONS = [
@@ -60,32 +60,32 @@ export default function AmbientBackdrop({ darkPink = false }) {
             src={photos[idx]}
             alt=""
             aria-hidden="true"
-            className="w-full h-full object-cover object-center blur-[9px] saturate-[1.18] brightness-[1.03]"
+            className="w-full h-full object-cover object-center blur-[9px] saturate-[1.15] brightness-[1.03]"
           />
         </motion.div>
       </AnimatePresence>
 
-      {/* Balanced Soft Warm Veil: Keeps Faces Clearly Visible While Foreground Cards Stay Crisp */}
+      {/* Warm Champagne Gold & Royal Berry Birthday Veil */}
       <div
         className={`absolute inset-0 transition-colors duration-700 ${
           darkPink
-            ? 'bg-gradient-to-b from-[#D91B57]/68 via-[#F4296A]/62 to-[#B51447]/74'
-            : 'bg-gradient-to-b from-[#FAF3EB]/58 via-[#FAF1EA]/46 to-[#F5DDE0]/62'
+            ? 'bg-gradient-to-b from-[#6B0F33]/74 via-[#8F1644]/68 to-[#580B29]/78'
+            : 'bg-gradient-to-b from-[#FDF7EE]/62 via-[#FBF1E3]/52 to-[#F6DFD8]/66'
         }`}
       />
 
-      {/* Soft Radial Highlight & Warm Edge Vignette */}
+      {/* Soft Radial Highlight & Warm Gold Edge Vignette */}
       <div
         className="absolute inset-0"
         style={{
           background: darkPink
-            ? 'radial-gradient(circle at 50% 45%, rgba(255,190,210,0.12) 0%, rgba(110,10,45,0.35) 100%)'
-            : 'radial-gradient(circle at 50% 42%, rgba(255,250,245,0.22) 0%, rgba(145,75,92,0.18) 100%)',
+            ? 'radial-gradient(circle at 50% 45%, rgba(243,201,107,0.14) 0%, rgba(55,6,26,0.4) 100%)'
+            : 'radial-gradient(circle at 50% 42%, rgba(255,252,245,0.24) 0%, rgba(168,120,62,0.18) 100%)',
         }}
       />
 
-      {/* Gentle Drifting Rose-Light Hearts / Petals */}
-      {FLOATING_PETALS.map((p) => (
+      {/* Floating Champagne Gold Sparkles & Hearts */}
+      {FLOATING_SPARKLES.map((p) => (
         <motion.span
           key={p.id}
           style={{ left: p.x, fontSize: p.size }}
@@ -93,7 +93,7 @@ export default function AmbientBackdrop({ darkPink = false }) {
           animate={{
             y: ['105vh', '-10vh'],
             x: [0, p.drift, -p.drift * 0.5],
-            opacity: [0, 0.45, 0.45, 0],
+            opacity: [0, 0.55, 0.55, 0],
             rotate: [0, 140, 260],
           }}
           transition={{
@@ -103,10 +103,10 @@ export default function AmbientBackdrop({ darkPink = false }) {
             ease: 'linear',
           }}
           className={`absolute top-0 ${
-            darkPink ? 'text-pink-100/60' : 'text-rose-400/55'
+            darkPink ? 'text-amber-200/75' : 'text-[#C98F34]/65'
           }`}
         >
-          ♡
+          {p.symbol}
         </motion.span>
       ))}
     </div>

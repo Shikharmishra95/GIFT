@@ -80,18 +80,18 @@ export default function RoomPuzzle({ onNext }) {
       exit={{ opacity: 0, y: -12 }}
       className="w-full max-w-md mx-auto px-5 pt-10 pb-6 flex flex-col items-center text-center"
     >
-      <p className="font-mono text-[10px] tracking-[0.25em] uppercase text-[#B36C7B]">
-        room 2 · the restoration desk
+      <p className="font-sans text-xs font-medium tracking-wider text-[#8C5B19]">
+        Room 2 · The Restoration Desk
       </p>
-      <h2 className="mt-1 font-serif font-bold text-2xl sm:text-3xl text-[#3A2426]">
-        This photo <span className="italic text-[#E23D6D]">fell apart.</span>
+      <h2 className="mt-1 font-serif font-bold text-2xl sm:text-3xl text-[#331B24]">
+        This photo <span className="italic text-[#8E1C46]">fell apart.</span>
       </h2>
       <p className="mt-1 font-mono text-xs text-[#8E656C] max-w-xs">
         Nine pieces. Tap two to swap them, or drag one where you want it.
       </p>
 
       {/* 3x3 Puzzle Frame */}
-      <div className="mt-5 relative w-full max-w-[300px] aspect-square bg-white p-2 rounded-xl border border-rose-200 card-shadow">
+      <div className="mt-5 relative w-full max-w-[300px] aspect-square bg-[#FFFDF9]/92 backdrop-blur-md p-2 rounded-xl border-2 border-[#DFBC7D] card-shadow">
         <div
           className={`w-full h-full grid grid-cols-3 grid-rows-3 ${
             solved ? 'gap-0' : 'gap-1'
@@ -185,8 +185,8 @@ export default function RoomPuzzle({ onNext }) {
         }}
         className={`mt-6 w-full max-w-[260px] py-3 rounded-full font-semibold text-sm transition ${
           solved
-            ? 'bg-[#F23F76] text-white shadow-lg shadow-rose-300/50 hover:bg-[#E12C64]'
-            : 'bg-rose-200/70 text-rose-400 cursor-not-allowed'
+            ? 'bg-[#8E1C46] text-white shadow-lg shadow-rose-900/20 hover:bg-[#741337]'
+            : 'bg-amber-200/70 text-amber-700/60 cursor-not-allowed'
         }`}
       >
         {solved ? 'Next room →' : 'Restore the photo to continue'}

@@ -19,17 +19,17 @@ export default function RoomLetter({ onNext }) {
       exit={{ opacity: 0, y: -12 }}
       className="w-full max-w-md mx-auto px-5 pt-10 pb-6 flex flex-col items-center text-center relative z-10"
     >
-      <p className="font-sans text-xs font-medium tracking-wider text-[#9A4B5E]">
-        Room 4 · The Reading Room
+      <p className="font-sans text-xs font-medium tracking-wider text-[#8C5B19]">
+        Room 4 · Birthday Reading Room
       </p>
-      <h2 className="mt-1 font-serif font-bold text-2xl sm:text-3xl text-[#3A2426]">
+      <h2 className="mt-1 font-serif font-bold text-2xl sm:text-3xl text-[#331B24]">
         {!opened ? (
           <>
-            A letter, sealed just for <span className="italic text-[#D8295C]">you</span>.
+            A birthday letter, sealed for <span className="italic text-[#8E1C46]">you</span>.
           </>
         ) : (
           <>
-            {giftConfig.senderName} wrote <span className="italic text-[#D8295C]">you this</span>
+            {giftConfig.senderName} wrote <span className="italic text-[#8E1C46]">you this</span>
           </>
         )}
       </h2>
@@ -99,7 +99,7 @@ export default function RoomLetter({ onNext }) {
                 soundManager.playPop()
                 onNext()
               }}
-              className="mt-6 w-full max-w-[260px] py-3 rounded-full bg-[#E63268] text-white font-semibold text-sm shadow-lg shadow-rose-400/35 hover:bg-[#D02358] transition"
+              className="mt-6 w-full max-w-[260px] py-3 rounded-full bg-[#8E1C46] text-white font-semibold text-sm shadow-lg shadow-rose-900/20 hover:bg-[#741337] transition"
             >
               One last room
             </button>

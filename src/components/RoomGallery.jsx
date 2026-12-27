@@ -157,11 +157,11 @@ export default function RoomGallery({ onNext }) {
       exit={{ opacity: 0, y: -12 }}
       className="w-full max-w-md mx-auto px-5 pt-8 pb-5 flex flex-col items-center text-center relative z-10"
     >
-      <p className="font-sans text-xs font-medium tracking-wider text-[#9A4B5E]">
-        Room 1 · The Gallery
+      <p className="font-sans text-xs font-medium tracking-wider text-[#8C5B19]">
+        Room 1 · The Birthday Gallery
       </p>
-      <h2 className="mt-1 font-serif font-bold text-2xl sm:text-3xl text-[#3A2426]">
-        Our <span className="italic text-[#D8295C]">photos</span>
+      <h2 className="mt-1 font-serif font-bold text-2xl sm:text-3xl text-[#331B24]">
+        Our <span className="italic text-[#8E1C46]">photos</span>
       </h2>
       <p className="mt-1 font-sans text-xs text-[#7D535B]">
         Every memory is covered in gold. Rub across to reveal it.
@@ -217,7 +217,7 @@ export default function RoomGallery({ onNext }) {
                 }}
                 className={`h-2 rounded-full transition-all ${
                   idx === index
-                    ? 'w-5 bg-[#E63268]'
+                    ? 'w-5 bg-[#8E1C46]'
                     : clearedIds[ex.id]
                     ? 'w-2 bg-[#D9A754]'
                     : 'w-2 bg-rose-200'
@@ -248,7 +248,7 @@ export default function RoomGallery({ onNext }) {
           soundManager.playPop()
           onNext()
         }}
-        className="mt-6 w-full max-w-[260px] py-3 rounded-full bg-[#E63268] text-white font-semibold text-sm shadow-lg shadow-rose-400/35 hover:bg-[#D02358] transition"
+        className="mt-6 w-full max-w-[260px] py-3 rounded-full bg-[#8E1C46] text-white font-semibold text-sm shadow-lg shadow-rose-900/20 hover:bg-[#741337] transition"
       >
         Keep walking
       </motion.button>

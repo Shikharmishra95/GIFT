@@ -46,8 +46,10 @@ export default function PolaroidCollage({ onNext }) {
             }}
             whileHover={{ scale: 1.06, rotate: 0, zIndex: 20 }}
             whileTap={{ scale: 0.97 }}
-            className="bg-[#FFFDF9] p-2.5 pb-5 rounded-sm polaroid-shadow w-36 sm:w-44 transition-shadow text-left cursor-pointer focus:outline-none"
+            className="bg-[#FFFDF9] p-2.5 pb-5 rounded-sm border border-[#EAD4AE] polaroid-shadow w-36 sm:w-44 transition-shadow text-left cursor-pointer focus:outline-none relative"
           >
+            {/* Subtle Gold Washi Tape Accent */}
+            <span className="pointer-events-none absolute -top-2 left-1/2 -translate-x-1/2 w-12 h-3.5 bg-[#EBD09B]/80 rotate-[-2deg] rounded-[1px]" />
             <div className="w-full aspect-[3/4] overflow-hidden bg-rose-50">
               <img
                 src={item.src}
@@ -69,7 +71,7 @@ export default function PolaroidCollage({ onNext }) {
         transition={{ delay: 0.85, duration: 0.65, ease: EXPO_OUT }}
         className="mt-11 text-center flex flex-col items-center"
       >
-        <h2 className="font-serif italic font-semibold text-2xl sm:text-3xl text-[#9E1C40] drop-shadow-sm">
+        <h2 className="font-serif italic font-semibold text-2xl sm:text-3xl text-[#7B133B] drop-shadow-sm">
           {giftConfig.collageHeading}
         </h2>
         <p className="mt-1.5 font-sans text-xs text-[#7E525A]">
@@ -81,7 +83,7 @@ export default function PolaroidCollage({ onNext }) {
           whileHover={{ scale: 1.03 }}
           whileTap={{ scale: 0.96 }}
           onClick={handleProceed}
-          className="mt-5 px-7 py-3 rounded-full bg-[#E63268] text-white font-semibold text-sm shadow-lg shadow-rose-400/35 hover:bg-[#D02358] transition"
+          className="mt-5 px-7 py-3 rounded-full bg-[#8E1C46] text-white font-semibold text-sm shadow-lg shadow-rose-900/20 hover:bg-[#741337] transition"
         >
           Step inside
         </motion.button>

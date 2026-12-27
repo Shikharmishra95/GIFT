@@ -7,7 +7,7 @@ import { soundManager } from '../utils/soundEffects'
 function RoseWreathLoader() {
   const petals = Array.from({ length: 8 }, (_, i) => {
     const angle = (i * 360) / 8
-    const colors = ['#F48AA8', '#FAD2DF', '#FFF8F6', '#F48AA8']
+    const colors = ['#D4A24C', '#E86A8D', '#FFF6E8', '#9E1B4D']
     return { angle, fill: colors[i % colors.length] }
   })
 
@@ -27,19 +27,19 @@ function RoseWreathLoader() {
             }}
           >
             <div
-              className="w-7 h-7 rounded-full shadow-sm border border-rose-200/80"
+              className="w-7 h-7 rounded-full shadow-sm border border-amber-200/80"
               style={{ backgroundColor: p.fill }}
             />
           </div>
         ))}
       </motion.div>
-      <p className="mt-6 font-mono text-xs tracking-[0.35em] text-[#9B6B73]">LOADING</p>
+      <p className="mt-6 font-mono text-xs tracking-[0.35em] text-[#8C5B19]">LOADING</p>
     </div>
   )
 }
 
 export default function StoryScroll({ onNext }) {
-  const [lockState, setLockState] = useState('locked') // 'locked' | 'loading'
+  const [lockState, setLockState] = useState('locked')
 
   useEffect(() => {
     if (lockState === 'loading') {
@@ -63,10 +63,6 @@ export default function StoryScroll({ onNext }) {
       exit={{ opacity: 0 }}
       className="min-h-screen w-full relative overflow-hidden"
     >
-      {/* Decorative corner roses */}
-      <div className="pointer-events-none fixed -top-6 -left-6 w-28 h-28 rounded-full bg-rose-300/35 blur-xl" />
-      <div className="pointer-events-none fixed -top-6 -right-6 w-28 h-28 rounded-full bg-amber-200/35 blur-xl" />
-
       <AnimatePresence mode="wait">
         {lockState === 'loading' ? (
           <motion.div
@@ -86,30 +82,29 @@ export default function StoryScroll({ onNext }) {
             transition={{ duration: 0.7 }}
             className="max-w-lg mx-auto px-6 pt-16 pb-24 flex flex-col items-center text-center"
           >
-            {/* Header */}
-            <h2 className="font-script text-5xl sm:text-6xl text-[#B32146] leading-tight">
+            <h2 className="font-script text-5xl sm:text-6xl text-[#7B133B] leading-tight">
               {giftConfig.intro.storyHeading}
             </h2>
             <p className="mt-2 font-serif text-lg sm:text-xl text-[#4E3135] font-medium">
               {giftConfig.intro.storySubheading}
             </p>
 
-            {/* Real Couple Portrait in Soft Keepsake Frame */}
+            {/* Real Couple Portrait in Champagne-Gold Keepsake Frame */}
             <motion.div
               initial={{ opacity: 0, scale: 0.92, rotate: -2 }}
               animate={{ opacity: 1, scale: 1, rotate: -1.5 }}
               transition={{ delay: 0.22, duration: 0.75, ease: [0.16, 1, 0.3, 1] }}
-              className="mt-8 w-64 sm:w-72 bg-[#FFFDF9] p-3 pb-6 rounded-sm polaroid-shadow relative"
+              className="mt-8 w-64 sm:w-72 bg-[#FFFDF9] p-3 pb-6 rounded-sm border border-[#EAD4AE] polaroid-shadow relative"
             >
-              <div className="overflow-hidden rounded-[2px] bg-rose-50">
+              <div className="overflow-hidden rounded-[2px] bg-amber-50">
                 <img
                   src={giftConfig.intro.coupleIllustration}
-                  alt="Shiva and Khushi"
+                  alt="Ujjwal and Khushi"
                   className="w-full h-auto object-cover"
                 />
               </div>
-              <p className="mt-2.5 font-hand text-xl text-[#642B37] text-center">
-                Us, forever ♡
+              <p className="mt-2.5 font-hand text-xl text-[#6E1438] text-center">
+                {giftConfig.intro.heroCaption}
               </p>
             </motion.div>
 
@@ -117,24 +112,24 @@ export default function StoryScroll({ onNext }) {
             <motion.div
               animate={{ y: [0, 6, 0] }}
               transition={{ repeat: Infinity, duration: 1.8 }}
-              className="mt-8 flex flex-col items-center text-[#9E757B]"
+              className="mt-8 flex flex-col items-center text-[#8C5B19]"
             >
               <span className="font-mono text-[11px] tracking-widest">scroll</span>
               <ChevronDown className="w-4 h-4 mt-1" />
             </motion.div>
 
-            {/* Highlighted Quote Card */}
+            {/* Highlighted Birthday Quote Card */}
             <motion.div
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.4 }}
               transition={{ duration: 0.75, ease: [0.16, 1, 0.3, 1] }}
-              className="mt-16 w-full bg-[#FFFDF9]/90 backdrop-blur-md border border-rose-200/80 rounded-2xl px-6 py-7 card-shadow relative"
+              className="mt-16 w-full bg-[#FFFDF9]/92 backdrop-blur-md border border-[#DFBC7D] rounded-2xl px-6 py-7 card-shadow relative"
             >
-              <div className="flex justify-center gap-1.5 mb-4 text-rose-400 text-xs">
+              <div className="flex justify-center gap-1.5 mb-4 text-[#D4A24C] text-xs">
+                <span>✦</span>
                 <span>♡</span>
-                <span>•</span>
-                <span>♡</span>
+                <span>✦</span>
               </div>
               <p className="font-serif text-lg sm:text-xl leading-relaxed text-[#3F292B]">
                 {giftConfig.intro.quoteLine1.map((part, i) => (
@@ -160,7 +155,7 @@ export default function StoryScroll({ onNext }) {
               </p>
             </motion.div>
 
-            {/* Heart Padlock */}
+            {/* Golden Heart Padlock */}
             <motion.button
               type="button"
               onClick={handleUnlock}
@@ -178,25 +173,22 @@ export default function StoryScroll({ onNext }) {
                 fill="none"
                 className="drop-shadow-md group-hover:drop-shadow-lg transition-all"
               >
-                {/* Shackle */}
                 <path
                   d="M24 36 V24 C24 14, 56 14, 56 24 V36"
-                  stroke="#E5B17A"
+                  stroke="#D4A24C"
                   strokeWidth="6.5"
                   strokeLinecap="round"
                 />
-                {/* Pixel-cute peach/gold heart body */}
                 <path
                   d="M40 76 C40 76, 12 58, 12 38 C12 28, 20 22, 29 22 C35 22, 39 26, 40 30 C41 26, 45 22, 51 22 C60 22, 68 28, 68 38 C68 58, 40 76, 40 76 Z"
-                  fill="#F7AA7E"
-                  stroke="#C97343"
+                  fill="#B52B5B"
+                  stroke="#F3C96B"
                   strokeWidth="3"
                 />
-                {/* Keyhole */}
-                <circle cx="40" cy="45" r="4.5" fill="#7D3E25" />
-                <path d="M38 48 L42 48 L43 58 L37 58 Z" fill="#7D3E25" />
+                <circle cx="40" cy="45" r="4.5" fill="#FFF3D6" />
+                <path d="M38 48 L42 48 L43 58 L37 58 Z" fill="#FFF3D6" />
               </svg>
-              <span className="mt-3 font-mono text-xs text-[#8D646B] tracking-wide">
+              <span className="mt-3 font-sans text-xs font-medium text-[#7D4B55] tracking-wide">
                 tap to open
               </span>
             </motion.button>

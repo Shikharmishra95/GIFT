@@ -4,11 +4,11 @@ import { giftConfig } from '../data/giftConfig'
 import { soundManager } from '../utils/soundEffects'
 
 const HEART_COLORS = [
-  ['#FF84AB', '#E83E76'],
-  ['#FFB4C8', '#F26B94'],
-  ['#FFD08A', '#F49854'],
-  ['#FF9BB4', '#D93B6B'],
-  ['#FFE6EE', '#F7A2BE'],
+  ['#F7D98C', '#D4952E'],
+  ['#E86A8D', '#9E1B4D'],
+  ['#FFD08A', '#C87B28'],
+  ['#F49BB4', '#7B133B'],
+  ['#FFF0D4', '#E5B15E'],
 ]
 
 export default function HeartTree({ onNext }) {
@@ -126,7 +126,7 @@ export default function HeartTree({ onNext }) {
           <p className="font-mono text-xs text-[#9C6C74] tracking-wide">
             {giftConfig.heartTree.topTag}
           </p>
-          <h2 className="mt-1 font-serif italic font-bold text-3xl sm:text-4xl text-[#A82145]">
+          <h2 className="mt-1 font-serif italic font-bold text-3xl sm:text-4xl text-[#7B133B]">
             {giftConfig.heartTree.mainTitle}
           </h2>
           <p className="mt-1 font-hand text-xl text-[#5F3C41]">

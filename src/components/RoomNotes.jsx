@@ -24,12 +24,12 @@ export default function RoomNotes({ onNext }) {
       exit={{ opacity: 0, y: -12 }}
       className="w-full max-w-md mx-auto px-5 pt-10 pb-6 flex flex-col items-center text-center"
     >
-      <p className="font-mono text-[10px] tracking-[0.25em] uppercase text-[#B36C7B]">
-        room 3 · the note wall
+      <p className="font-sans text-xs font-medium tracking-wider text-[#8C5B19]">
+        Room 3 · Birthday Notes
       </p>
-      <h2 className="mt-1 font-serif font-bold text-2xl sm:text-3xl text-[#3A2426]">
+      <h2 className="mt-1 font-serif font-bold text-2xl sm:text-3xl text-[#331B24]">
         {giftConfig.senderName} wrote these{' '}
-        <span className="italic text-[#E23D6D]">about you</span>
+        <span className="italic text-[#8E1C46]">for your birthday</span>
       </h2>
       <p className="mt-1 font-mono text-xs text-[#8E656C]">
         Tap each note to open it.
@@ -92,8 +92,8 @@ export default function RoomNotes({ onNext }) {
         }}
         className={`mt-4 w-full max-w-[260px] py-3 rounded-full font-semibold text-sm transition ${
           allOpened
-            ? 'bg-[#F23F76] text-white shadow-lg shadow-rose-300/50 hover:bg-[#E12C64]'
-            : 'bg-rose-200/70 text-rose-400 cursor-not-allowed'
+            ? 'bg-[#8E1C46] text-white shadow-lg shadow-rose-900/20 hover:bg-[#741337]'
+            : 'bg-amber-200/70 text-amber-700/60 cursor-not-allowed'
         }`}
       >
         {allOpened ? 'Next room →' : 'Open every note first'}

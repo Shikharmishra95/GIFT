@@ -35,17 +35,17 @@ export default function MuseumDoor({ onEnter }) {
       className="min-h-screen w-full flex flex-col items-center justify-center px-5 py-10 select-none"
     >
       {/* Top Banner */}
-      <p className="font-mono text-[10px] tracking-[0.25em] uppercase text-[#B36C7B] bg-rose-100/70 px-3 py-1 rounded-full mb-3">
-        closed to everyone, except you
+      <p className="font-sans text-[11px] font-semibold tracking-[0.2em] uppercase text-[#8C5B19] bg-amber-100/80 border border-[#DFBC7D] px-3.5 py-1 rounded-full mb-3">
+        birthday edition · guest of honor
       </p>
-      <h1 className="font-serif font-bold text-2xl sm:text-3xl text-[#3A2426] text-center">
+      <h1 className="font-serif font-bold text-2xl sm:text-3xl text-[#331B24] text-center">
         {giftConfig.museum.titlePrefix}{' '}
-        <span className="italic text-[#B32146]">{giftConfig.museum.titleHighlight}</span>
+        <span className="italic text-[#8E1C46]">{giftConfig.museum.titleHighlight}</span>
       </h1>
       <p className="mt-1.5 font-mono text-xs text-[#8D646B]">{giftConfig.museum.rule}</p>
 
       {/* Door Frame with 3D Perspective */}
-      <div className="mt-8 relative w-64 sm:w-72 h-[370px] rounded-t-[140px] bg-[#2D1826] p-2.5 shadow-2xl border-4 border-[#633352]">
+      <div className="mt-8 relative w-64 sm:w-72 h-[370px] rounded-t-[140px] bg-[#2B101D] p-2.5 shadow-2xl border-4 border-[#B8893D]">
         {/* Warm golden interior revealed when door opens */}
         <div className="w-full h-full rounded-t-[130px] bg-gradient-to-b from-[#FFF6D6] via-[#FFE5B4] to-[#FFD29D] flex flex-col items-center justify-center px-6 text-center relative overflow-hidden">
           <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(255,255,255,0.85),transparent_70%)]" />
@@ -76,7 +76,7 @@ export default function MuseumDoor({ onEnter }) {
           }
           transition={{ duration: isOpening ? 1.1 : 0.25, ease: 'easeInOut' }}
           style={{ transformOrigin: 'left center', transformStyle: 'preserve-3d' }}
-          className="absolute inset-2.5 rounded-t-[128px] bg-gradient-to-b from-[#9E5283] to-[#7D3A66] border-2 border-[#B874A0] cursor-pointer flex flex-col items-center pt-14 shadow-inner"
+          className="absolute inset-2.5 rounded-t-[128px] bg-gradient-to-b from-[#7B173E] to-[#560D2A] border-2 border-[#D4A24C] cursor-pointer flex flex-col items-center pt-14 shadow-inner"
         >
           {/* Museum Plaque */}
           <div className="bg-[#FDF9F3] border border-[#D4AF6A] rounded-md px-4 py-2 text-center shadow-sm w-44">

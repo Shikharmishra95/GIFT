@@ -141,13 +141,13 @@ export default function BowArrowGame({ onNext }) {
         >
           <defs>
             <radialGradient id="heartGlow" cx="50%" cy="45%" r="55%">
-              <stop offset="0%" stopColor="#FF9BB8" />
-              <stop offset="55%" stopColor="#F84B84" />
-              <stop offset="100%" stopColor="#C92158" />
+              <stop offset="0%" stopColor="#F5CF7E" />
+              <stop offset="55%" stopColor="#C4255C" />
+              <stop offset="100%" stopColor="#7B133B" />
             </radialGradient>
             <radialGradient id="halo" cx="50%" cy="50%" r="50%">
-              <stop offset="0%" stopColor="#FF88AC" stopOpacity="0.5" />
-              <stop offset="100%" stopColor="#FF88AC" stopOpacity="0" />
+              <stop offset="0%" stopColor="#F3C96B" stopOpacity="0.55" />
+              <stop offset="100%" stopColor="#F3C96B" stopOpacity="0" />
             </radialGradient>
           </defs>
 
@@ -275,10 +275,10 @@ export default function BowArrowGame({ onNext }) {
               transition={{ duration: 0.55 }}
               className="absolute top-28 inset-x-0 text-center px-4"
             >
-              <h2 className="font-serif italic font-bold text-3xl sm:text-4xl text-[#9B1D42]">
+              <h2 className="font-serif italic font-bold text-3xl sm:text-4xl text-[#7B133B]">
                 {giftConfig.bowGame.revealQuote}
               </h2>
-              <p className="mt-2 font-hand text-xl text-[#7A4450]">
+              <p className="mt-2 font-hand text-xl text-[#8C5B19]">
                 {giftConfig.bowGame.signature}
               </p>
               <motion.p

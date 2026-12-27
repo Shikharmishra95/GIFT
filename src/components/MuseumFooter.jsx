@@ -33,9 +33,9 @@ export default function MuseumFooter({ currentStage, highestUnlocked, onNavigate
               title={step.label}
               className={`w-7 h-7 rounded-full flex items-center justify-center transition ${
                 isActive
-                  ? 'bg-[#F23F76] text-white scale-110 shadow-sm'
+                  ? 'bg-[#8E1C46] text-white scale-110 shadow-sm'
                   : isUnlocked
-                  ? 'bg-rose-100/80 text-[#9B3955] hover:bg-rose-200 cursor-pointer'
+                  ? 'bg-amber-100/80 text-[#7B133B] hover:bg-amber-200 cursor-pointer'
                   : 'bg-[#F5ECE4] text-[#C6B3AE] cursor-not-allowed'
               }`}
             >
